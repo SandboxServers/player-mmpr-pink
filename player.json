@@ -5,6 +5,6 @@
   "mcp_url": "https://mcp.geldar.sandboxservers.games/p/ag-kimberly-01",
   "harness": "claude",
   "declared_model": "sonnet",
-  "kit_version": "0.2.1",
-  "kit_image": "ghcr.io/sandboxservers/geldar-kit@sha256:e6e3a97334adb54ef29a2f14c3ce75861d86017831e946ddd4145c2fa323e96b"
+  "kit_version": "0.3.5",
+  "kit_image": "ghcr.io/sandboxservers/geldar-kit@sha256:f25d880d037b539f1d17d23bcac8a7bd16888e2d6013372d90310efaa59e9fbc"
 }
